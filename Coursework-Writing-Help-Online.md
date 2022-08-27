@@ -22,7 +22,7 @@ We are trying to solve the student’s difficulties by defining the resources to
 
 College Library is a kind of treasure trove of data for the students because they can easily collect a massive information about several topics easily. In this place, you can easily get useful and valid information about relevant topics. But the fact is that students need to spend some time in the library to collect the points about the selected topic. To make it simple, students can also take support from library staff as well. We are also ready to give complete support to students with the help of our Coursework writers. 
 
-### Magazine, Books; you can also define these as great sources for students. These are also some of the valuable resources for students to fetch information. You can pick the information directly from these books, and magazines as per your topic and subject.  We must say that this is one of the helpful resources for the students while writing coursework. 
+**Magazine, Books;** you can also define these as great sources for students. These are also some of the valuable resources for students to fetch information. You can pick the information directly from these books, and magazines as per your topic and subject.  We must say that this is one of the helpful resources for the students while writing coursework. 
 
 ### Who Assign Coursework and Why?
 
